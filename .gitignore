@@ -1,0 +1,10 @@
+node_modules
+dist
+.npm-cache
+.edge-qa*
+dev-server*.log
+qa-*.png
+*.local
+.DS_Store
+
+.vercel
